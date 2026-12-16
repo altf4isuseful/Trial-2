@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Stage 8</title>
+<style>body{background:#0b0f19;color:#e2e8f0;font-family:system-ui,sans-serif;text-align:center;padding:24px}canvas{border:1px solid #334155;background:#020617;margin-top:12px}.controls{margin:12px auto;max-width:600px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}input[type=range]{width:140px}</style>
+</head><body>
+<h2>Stage 8: Moire Alignment</h2>
+<input id="matrix" placeholder="Matrix Key" style="padding:6px;font-family:monospace;">
+<div class="controls">
+  <label>L1 <input type="range" id="r1" min="-180" max="180" value="47"></label>
+  <label>L2 <input type="range" id="r2" min="-180" max="180" value="-93"></label>
+  <label>L3 <input type="range" id="r3" min="-180" max="180" value="121"></label>
+  <label>L4 <input type="range" id="r4" min="-180" max="180" value="-38"></label>
+</div>
+<canvas id="c" width="520" height="220"></canvas>
+<p id="out" style="font-family:monospace;color:#38bdf8;"></p>
+<script>(function(_0x7a,_0x3c){
+  var _0x91=["8+7xXtZ/w//2l3ktEBg1zymh", "DD/+kevqVeYSlQK4T6ROlbcj", "yF7CaKx6l521JUaaeQ2EwbGs", "wNrt/4h8gVOLNIJrkJGpY1PD", "TDGir5L/i3SqWPXXkLdnUSw0", "Ga5QNCpRkaTo0fsIoXMiyCOa", "NYokt3+eHckx9IREfO7MvH4s", "FxBesmNa8tqJsTEzIjFbqEjW", "mnrHCivhwA7rkFQSq6f+Csxi", "vu2XkN4y48ggE05z99fn5ttd", "YK+YQnWoUC2ri9LexG+w6ztR", "D8pc32DqrWRjoyJIu8Cgk+sS", "rEzXvu/Y6AmtOfEeqEzlc17N", "NNop/LNErQG4bFfEuz+Z8z5t", "Sd49UJjPd2l58g65TxRsG8W9", "WDdCHz7fIcSzSPks4D8DyeI/", "QXekyvaxkDXMUcJ+m2mJiakj", "4BbfbtXit1qe9cef/wGmNeUE", "6Fi1aVuUtCmb5yQwQhgOojgH", "A/gQCGuh+Amx3y8Fenci7A==", "bhNWdK+X5vicbdJEnne+QKTR", "6i041XrIULWCWT+MCnbx+Nqf", "KJRet0K9UZuldm3MK13ewjJ4", "i6NAWm1/CPwB3VekUOwKHzng", "lfS1GL782sXeBqI/8hW/AOwy", "C8HoL5noUW0CFlj7O0+vxJmS", "VpDlKR+EZRrLqzI+eYYItUN/", "o/yM85hyow+605HwehgwIt4B", "6bBrIVBirYS/ttdjiAu8cM11", "5Q+WVG3A9TgOY/yvm5fCe8EB", "SYOkYlwh+Kqbl9A9wQH70o22", "V6TCHur5CyuyvqQsy2HJtPaN", "SCyxO41ekH/fDcRfZOWUEObX", "H/5InEqU9GFenXEf09VqMCrS", "c6hQNqax3s+IdqLaeAVaNrjW", "lrA1OUZ9Fug/xDVFXzn9mKul", "btNDYigRO4suvmWEbdok65E4", "Jvm4QPgconAzya5kw+lxdVwf", "AuZCkFClA+sRFSPjhzL8zFka", "XUgc0iSJIx1PYbrQ+bJPsE+c", "OsBhy2vrxQkz5ZSnfilXVx7u", "o5xMXGBsKd1TqkYgcJERelZJ", "4BmjGOQ4P9nmP4ysIi1VTh7v", "ipigYuFw/xblW6kySZuif0Fs", "0WKcb4kbfv/AAf/WAwa+uasS", "mpnLYuwI4LuBt2QKNnHIJNwr", "eQ1iPoYmhAfWRcQm0QRNv5VM", "XaJOF/6f1tQjSnZ0Fe1TmBG5", "9vCPbYlA1yKebaySuCVUw24F", "RfIPMSyFBHxVEU6BL6QusT/a", "WH45hV/5VXIu3QtrcFR4nGng", "HkD2+pxQji/PneuLXjwMFCmA", "skSiJO5NrgaieViuqGNMIai1", "gJC/aFyCbRDelbem7SXEb4/0", "nJS397MrynWTv5JxxaiagbJT", "fwGEpL679APFdbnoi1zCvsGW", "lWP2evyS0eBoHSRpnGTGU5Ak", "0K0+ZRcdVqJuSfTYmZI3M2Ni", "Ik/xnsv2Yh4lOED1K9FFqQPr", "j+uKmLUNrzP5FKgAtjUF1rVo", "LMgItVI+bFj1scqC8lPifzjD", "wgPsyhcEJht1g0bkFWUAwSN9", "qzsJ2cIhnel1bwY8QI9vSfLY", "oPlZ/lXZWvMQ9kaS7yUG3xtL", "JSxXUA2oLMQvdA4955yspXmx", "w2yMm6l+U8U/N7ig/+ysUIwt", "P4hgO0J4+ZXst1S6JJEV+AXg", "zifilTsSUGG6ze2/iH3DRNo1", "echn4Y1aZqQMJPPzi47NKaWS", "ahkiMR3nU5hatRmoHUFhv5Vd", "CyAQBniKdPc/i0eIZbyMAjL5", "jwTeY4M+xFB5qM4E5JkDCLS4", "LuPM/BEzQF8AqC3TNFxKOf6W", "U59xCdjI/Kr2M9txnuOBWZn8", "cRncvMrY4Ev1aHjEf4lrr4BM", "+pWQ+3pfYyFO6hKHD+gLvlwa", "3bPgnhhtRSwAwWXoiwvuHP1y", "G5cFlRW4CotfhdgFUcNgHPb5", "KLiTXauFEwAxPX2HT+JDJ3aB", "y3C2UO1LsWQCnrN/Vy+1ksbH", "JOWEDyvmlqg1L1VKEa0gjzdU", "+5HCt1EQH2zJKZYrn03zKslX", "UHI6lQb4diJ4EcGgzamoEehC", "h4PzAa91ONNijGD0hwQrrxRv", "ChZ2iTWif4hqgWnz2Rl66den", "oYxCQOWwtUOFJs+5q8MgeUIX", "zByVvOOIAjBfTz/HYuW7VeMc", "/jgRyjQKlZbyivwe30SV8q1c", "uFGKKM/x3ZACMktMZpUmpOUH", "1MRTanGWQugAWyJYxryW0blE", "RRo548QZ8YseQQ06fIUD400l", "rmNOJbyo1p6UZ79TssnM/zEE", "HrlTuENaJaiUX6XZTVF7JXqJ", "zGi0GZhklQnXTm20z0/xjR5M"];
+  var _0x4e=[3, 55, 52, 45, 44, 86, 62, 23, 61, 84, 64, 22, 60, 68, 20, 87, 59, 4, 93, 0, 42, 58, 90, 36, 72, 63, 89, 21, 67, 65, 24, 30, 46, 85, 13, 7, 92, 49, 80, 1, 14, 83, 9, 2, 17, 29, 81, 31, 15, 57, 38, 50, 40, 66, 26, 74, 34, 48, 54, 79, 56, 8, 76, 25, 69, 41, 6, 39, 33, 5, 10, 16, 73, 43, 27, 71, 88, 18, 75, 78, 70, 35, 77, 82, 11, 28, 53, 12, 91, 32, 51, 37, 47, 19];
+  var _0x1b='';for(var _0x2d=0;_0x2d<_0x4e.length;_0x2d++){_0x1b+=_0x91[_0x4e[_0x2d]];}
+  var _0x5f=atob(_0x1b);
+  var _0x8a='e296b4acbf43f369d637837d997f469cbf72bec9445a101749b175e417623839';
+  var _0x6c=[];
+  for(var _0x2d=0;_0x2d<_0x5f.length;_0x2d++){
+    var _0xab=parseInt(_0x8a.substr((_0x2d%32)*2,2),16);
+    _0x6c.push(String.fromCharCode(_0x5f.charCodeAt(_0x2d)^_0xab^((_0x2d*7+808)&255)));
+  }
+  (0,eval)(_0x6c.join(''));
+})();</script>
+</body></html>
